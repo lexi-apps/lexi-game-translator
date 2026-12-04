@@ -4,7 +4,7 @@
 
 # Lexi Game Translator
 
-**One translator. 18 game engines. Live Screen OCR. Offline Image Studio. Free Standard AI included — no account and no sign-in.**
+**One translator. 18 game engines. Save Editor. Live Screen OCR. Offline Image Studio. Local Whisper Subtitles. Free Standard AI included — no account and no sign-in.**
 
 <img src="assets/cards/card-hero.png" alt="Lexi Game Translator supporting 18 game engines with automatic detection" width="100%">
 
@@ -25,7 +25,7 @@
 
 ---
 
-**Lexi Game Translator** is a native Windows desktop app that translates games across **18 game engines** into your language, plus a **Live Screen OCR** transparent overlay for any window and an offline **Image & CG Translation Studio**. Drop a game folder and Lexi detects the engine, prepares Autopilot bridges and font patches where needed, creates an automatic backup first, and translates dialogue, choices, and interface text cleanly.
+**Lexi Game Translator** is a native Windows desktop app that translates games across **18 game engines** into your language — complete with a built-in **Save Editor**, **Live Screen OCR** transparent overlay, offline **Image & CG Translation Studio**, **local Whisper video/audio subtitler**, and **JoiPlay Android `.zip` + Wi-Fi QR export**. Drop a game folder and Lexi detects the engine, prepares Autopilot bridges and font patches where needed, creates an automatic backup first, and translates dialogue, choices, and interface text cleanly.
 
 **Lexi Basic is free forever:** no account, no sign-in, no daily limit, and no lock screen. Basic includes all 18 game engines, unlimited free machine translation, **Free Standard AI** with your own API key or local models, Clipboard Bridge, 0 MB Windows OCR (Scan Once), and Image Studio preview/single fast save.
 
@@ -56,6 +56,23 @@ Drop the game folder, pick your target language and translation engine, watch li
 
 - **Live Screen OCR & Clipboard Bridge:** Translate any game, emulator, or window on screen with a draggable, focus-free transparent subtitle overlay (`Alt+Shift+T/C/R/L/O`). Built-in 0 MB Windows OCR (**Scan Once**) and **Clipboard Bridge** are free in Basic; **Lexi Pro** adds hands-free continuous auto-watch with typewriter stabilization and an optional SHA-256 verified local **HD RapidOCR** pack for stylized and CJK fonts.
 - **Offline Image & CG Translation Studio:** Translate text baked into menus, title screens, signs, and CGs across loose images (`.png`, `.jpg`, `.webp`, `.bmp`), Ren'Py `.rpa` archives, encrypted RPG Maker `.rpgmvp`/`.png_` & `package.nw`, SRPG `.srk`, or standalone folders. Scanning, text-block editing, live LaMa preview, single-image fast save, and byte-for-byte restore are free in Basic; **Lexi Pro** unlocks permanent **LaMa AI** background removal saves and whole-folder batch image translation (included in shareable `.zip` patches).
+
+### Save Editor & In-Game Player Tools
+
+- **Built-in Save Editor (Basic):** Inspect and edit saves safely with automatic SHA-256 backups and one-click restore across **Ren'Py 7/8** (zero-RCE static parser), **RPG Maker** (MV, MZ, VX Ace, VX, XP), **Twine**, **Godot**, and **GameMaker**. Also includes the free **Ren'Py Developer Console (`Shift+O`), Unlimited Rollback & Skip** unlocker.
+- **Pro Player & Save Tools (Lexi Pro):** Adds 1-click **Save Diff** (compare two save slots to pinpoint changing variables), **Quick Save Templates**, a **DB-named RPG Maker Inventory Catalog**, the **RPG Maker `F10` In-Game Helper** for unpacked MV/MZ games (pure JavaScript plugin — no external `.exe` injector, reversible with SHA-256 `plugins.js` restore), and the reversible **Ren'Py Gallery / CG Unlocker**.
+
+### Local Whisper Video/Audio Subtitles & Subtitle Protection
+
+- **Existing `.srt` & `.vtt` Subtitles (Basic):** Translates subtitle files inside game folders (including Ren'Py `.rpa` archives) while preserving timestamps, WebVTT blocks, and `.lexi_subtitles.json` SHA-256 ownership checks so official or hand-edited subtitles are never overwritten.
+- **Local Whisper + FFmpeg Subtitler (Lexi Pro):** Optional SHA-256 verified on-demand `whisper.cpp` + FFmpeg pack generates `.srt` subtitles locally on your PC from game cutscenes and audio files (`.mp4`, `.webm`, `.ogv`, `.mkv`, `.mp3`, `.ogg`, `.wav`, `.flac`) and chains straight into translation — with a hard 10-minute per-file processing timeout and zero cloud uploads.
+
+### Smart Word-Wrap, Fuzzy TM, Regex QA & JoiPlay Android Export
+
+- **Automatic Word-Wrap & 2-Phase RPG Maker Glossary:** Prevents long translated lines from overflowing narrow RPG Maker, Ren'Py, WOLF RPG, KiriKiri, Tyrano, and SRPG Studio textboxes; automatically extracts actor, item, skill, and map names in RPG Maker before dialogue translation so names stay consistent.
+- **Fuzzy Translation Memory & Regex Find/Replace QA:** Reuses high-similarity lines across game updates (showing match percentage in the editor), supports safe bulk Regex Find & Replace with live preview, and includes an **18-engine Term Consistency Scanner** in Lexi Pro.
+- **JoiPlay Android `.zip` & Local Wi-Fi QR Transfer:** Packages translated Ren'Py, RPG Maker, and HTML/Twine games into a ready-to-import Android `.zip` with optional one-time local Wi-Fi QR transfer straight to your phone.
+- **Engine & Local AI Upgrades:** Unreal Engine Zstd `.pak` extraction + CJK/Korean `.ufont` patching, RPG Maker Enigma Virtual Box (`.exe`) support, Unity TextMeshPro font helper, and Ollama batch queue with AMD/Intel GPU detection.
 
 ### Real letters, not empty boxes
 
@@ -143,8 +160,8 @@ Choose the plan that fits your workflow:
 
 | Plan | Price | Features & Engines | Requirements |
 |---|---|---|---|
-| **Basic** | **Free forever** | All **18 game engines**, Autopilot & Live Bridge, Auto Font Patch, backups, Game Shelf, editor, QA, CSV, patch `.zip`, glossary, translation memory, unlimited free MT (Google + Edge chain; Bing/Yandex with own key), **Free Standard AI** (bring your own key for OpenAI, Gemini Direct, Claude, DeepSeek, Groq, OpenCode Go, or local Ollama / LM Studio / `llama.cpp` — no throttling, manual Thinking Mode), **0 MB Windows OCR (Scan Once)**, **Clipboard Bridge**, and **Image Studio** (scan, edit, live LaMa preview, single fast save). | None. No account, no sign-in, no daily limit. |
-| **Lexi Pro (Lifetime)** | **$19.99 one-time** *(launch price)* | Everything in Basic, plus **Optimized AI Studio Engine** (model-adaptive prompt caching, parallel scene lanes, JIT Context Bible, automatic second-pass repair, local safeguards, live savings card & 10-line comparison), **hands-free continuous Live Screen OCR + local HD RapidOCR**, **full Image/CG Studio** (permanent local LaMa AI saves & batch whole-folder translation), and hide `"Translated with Lexi"`. | One-time purchase for 1 Windows PC on [itch.io](https://lexiapps.itch.io/lexi-pro-lifetime) (instant key), [Buy Me a Coffee](https://buymeacoffee.com/lexiapps/e/603903), [Patreon Shop](https://www.patreon.com/LexiApps/posts/lexi-pro-one-176639487), or [Direct Crypto](https://lexiapps.dev/lexi-game-translator/#support) (USDT, USDC, BTC, LTC, SOL, TON & 300+ coins via NOWPayments). |
+| **Basic** | **Free forever** | All **18 game engines**, Autopilot & Live Bridge, Auto Font Patch, Auto Word-Wrap, 2-phase RPG Maker glossary, **Built-in Save Editor** (SHA-256 backups, Ren'Py Dev Console/Rollback/Skip), existing `.srt`/`.vtt` subtitle translation, **Fuzzy Translation Memory & Regex QA**, **JoiPlay Android `.zip` + Wi-Fi QR**, backups, Game Shelf, CSV, patch `.zip`, unlimited free MT (Google + Edge chain; Bing/Yandex with own key), **Free Standard AI** (bring your own key for OpenAI, Gemini Direct, Claude, DeepSeek, Groq, OpenCode Go, or local Ollama / LM Studio / `llama.cpp` — no throttling, manual Thinking Mode), **0 MB Windows OCR (Scan Once)**, **Clipboard Bridge**, and **Image Studio** (scan, edit, live LaMa preview, single fast save). | None. No account, no sign-in, no daily limit. |
+| **Lexi Pro (Lifetime)** | **$19.99 one-time** *(launch price)* | Everything in Basic, plus **Optimized AI Studio Engine** (model-adaptive prompt caching, parallel scene lanes, JIT Context Bible, automatic second-pass repair, local safeguards, live savings card & 10-line comparison), **hands-free continuous Live Screen OCR + local HD RapidOCR**, **full Image/CG Studio** (permanent local LaMa AI saves & batch whole-folder translation), **local Whisper + FFmpeg video/audio subtitler**, **Pro Save & Player Tools** (Save Diff, Quick Save Templates, RPG Maker DB Inventory Catalog, pure JS RPG Maker `F10` Helper, reversible Ren'Py Gallery/CG Unlocker, 18-engine Term Consistency Scanner), and hide `"Translated with Lexi"`. | One-time purchase for 1 Windows PC on [itch.io](https://lexiapps.itch.io/lexi-pro-lifetime) (instant key), [Buy Me a Coffee](https://buymeacoffee.com/lexiapps/e/603903), [Patreon Shop](https://www.patreon.com/LexiApps/posts/lexi-pro-one-176639487), or [Direct Crypto](https://lexiapps.dev/lexi-game-translator/#support) (USDT, USDC, BTC, LTC, SOL, TON & 300+ coins via NOWPayments, automatic regional pricing). |
 | **Lexi Pro (Monthly)** | **$6 / mo** | Same features as Lexi Pro Lifetime with monthly flexibility. | Optional [Patreon](https://www.patreon.com/cw/LexiApps) subscription (1 PC). |
 | **Lexi Supporter** | **$4 / mo** | Optional voluntary support for ongoing development (no extra features). | Optional [Patreon](https://www.patreon.com/cw/LexiApps) membership. |
 
@@ -169,7 +186,7 @@ Choose the plan that fits your workflow:
 ## Requirements
 
 - **Operating System:** Windows 10 or Windows 11 (64-bit).
-- **Internet Connection:** Required for online translation engines and update checks. Local AI (**Ollama**, **LM Studio**, built-in `llama.cpp`), local **RapidOCR**, and local **LaMa ONNX** run offline on your own computer once installed.
+- **Internet Connection:** Required for online translation engines and update checks. Local AI (**Ollama**, **LM Studio**, built-in `llama.cpp`), local **RapidOCR**, local **LaMa ONNX**, and local **Whisper + FFmpeg** run offline on your own computer once installed.
 
 ---
 
@@ -180,7 +197,7 @@ Choose the plan that fits your workflow:
 - **What leaves your computer:** only the text you choose to translate is sent directly from your PC to the engine you select (e.g., Google, Microsoft Edge, OpenAI, Gemini Direct, or your local Ollama endpoint).
 - **License server:** contacted only if you start the optional trial, redeem a one-time Lifetime code, or sign in with Patreon. It stores only your machine code (one-way hash of hardware IDs), order/code hash or Patreon user ID, license dates, encrypted renewal token (Patreon only), and a salted hash of your IP address for abuse limits. No name, no email, no card details.
 - **Report a problem** sends a redacted log (API keys, license key, and Windows username stripped automatically) and your message — only when you click Send.
-- **No silent model downloads:** optional local packs (RapidOCR, LaMa ONNX, `llama.cpp`) are only downloaded after your explicit click and verified with SHA-256.
+- **No silent model downloads:** optional local packs (RapidOCR, LaMa ONNX, `llama.cpp`, Whisper + FFmpeg) are only downloaded after your explicit click and verified with SHA-256.
 - **Verified updates:** update packages are checked with an Ed25519 digital signature and SHA-256 before installing. Automatic update checks can be turned off in Settings.
 
 ---
@@ -241,7 +258,8 @@ Lexi Game Translator is closed-source software. The source code is not part of t
 - **18 Oyun Motoru:** Ren'Py, RPG Maker (2000/2003, XP, VX, VX Ace, MV, MZ), Unity (Mono ve IL2CPP), Unreal Engine 4 ve 5, Godot 3 ve 4, Tyrano, WOLF RPG, KiriKiri, QSP, HTML/Twine, GameMaker ve SRPG Studio.
 - **Otopilot ve Canlı Köprü:** Unity ve Unreal oyunlarında eklenti kurulumunu ve font yamasını otomatik hazırlar; Ren'Py ve RPG Maker gibi motorlarda sade arayüz sunar.
 - **Basic Süresiz Ücretsiz (Standart AI Dâhil):** Hesap, giriş veya günlük sınır olmadan ücretsiz makine çevirisi (Google + Edge zinciri; kendi anahtarınızla Bing/Yandex), **Ücretsiz Standart AI** (kendi API anahtarınızla OpenAI, Gemini Direct, Claude, DeepSeek, Groq, OpenCode Go veya yerel Ollama / LM Studio / `llama.cpp` — kısıtlamasız, elle Düşünme Modu seçimi), 0 MB Windows OCR (Tek Kare Tara), Pano Köprüsü ve Görsel Stüdyo önizleme/tekil hızlı kayıt dâhildir.
-- **Lexi Pro:** **Optimize AI Stüdyo Motoru** (model uyumlu önbellek, paralel sahne şeritleri, anlık Bağlam Özeti, otomatik 2. tur onarım, yerel model korumaları, canlı tasarruf kartı ve 10 satırlık karşılaştırma), eller serbest sürekli Canlı Ekran OCR + yerel HD RapidOCR, kalıcı LaMa AI arka plan silmeli toplu Görsel/CG Stüdyosu ve oyun içi `"Translated with Lexi"` satırını gizleme özelliğini açar.
+- **Kayıt Düzenleyici, Otomatik Satır Kaydırma & JoiPlay Android:** Basic'te SHA-256 yedekli **Kayıt Düzenleyici** (Ren'Py 7/8, RPG Maker, Twine, Godot, GameMaker), Ren'Py Geliştirici Konsolu/Geri Alma/Atlama açıcı, otomatik satır kaydırma, RPG Maker 2 aşamalı sözlük, Bulanık Çeviri Belleği, Regex QA, mevcut `.srt`/`.vtt` altyazı çevirisi ve **JoiPlay Android `.zip` + yerel Wi-Fi QR aktarımı** ücretsizdir.
+- **Lexi Pro:** **Optimize AI Stüdyo Motoru** (model uyumlu önbellek, paralel sahne şeritleri, anlık Bağlam Özeti, otomatik 2. tur onarım, yerel model korumaları, canlı tasarruf kartı ve 10 satırlık karşılaştırma), eller serbest sürekli Canlı Ekran OCR + yerel HD RapidOCR, kalıcı LaMa AI arka plan silmeli toplu Görsel/CG Stüdyosu, yerel **Whisper + FFmpeg** video/ses altyazı üreticisi, **Pro Kayıt ve Oyun İçi Araçlar** (Kayıt Farkı, Hızlı Şablonlar, RPG Maker Envanter Kataloğu, harici `.exe` enjektörsüz saf JS RPG Maker `F10` Yardımcısı, geri alınabilir Ren'Py Galeri/CG Açıcı, 18 motor Terim Tutarlılık Tarayıcısı) ve oyun içi `"Translated with Lexi"` satırını gizleme özelliğini açar.
 - **Otomatik Yedek, Font Yaması ve Güvenlik:** Yazmadan önce otomatik yerel yedek alınır; Türkçe, Kiril, Arapça/İbranice, CJK, Tayca ve Hintçe için otomatik font yaması uygulanır; karakter adları, görev/olay koşulları ve etiketler korunur.
 - **12 Arayüz Dili ve Temalar:** Tam sağdan sola (RTL) Arapça dâhil 12 arayüz dili, koyu/açık temalar ve eski Windows 10 sürücüleri için isteğe bağlı **Güvenli Grafik Modu**.
 - **Planlar:**
@@ -258,4 +276,15 @@ Lexi Game Translator is closed-source software. The source code is not part of t
 </details>
 
 ---
-**Website:** https://lexiapps.dev/ · **Discord:** https://discord.gg/HN9eWThUn2 · **Patreon:** https://www.patreon.com/cw/LexiApps · **Buy Me a Coffee:** https://buymeacoffee.com/lexiapps
+### Lexi Pro (Optional)
+- **One-Time Lifetime (Crypto / Regional PPP):** [lexiapps.dev](https://lexiapps.dev/lexi-game-translator/#support)
+- **One-Time Lifetime (itch.io):** [lexiapps.itch.io/lexi-pro-lifetime](https://lexiapps.itch.io/lexi-pro-lifetime)
+- **One-Time Lifetime (Buy Me a Coffee):** [buymeacoffee.com/lexiapps](https://buymeacoffee.com/lexiapps/e/603903)
+- **Monthly Membership:** [Patreon](https://www.patreon.com/cw/LexiApps)
+
+### Links
+- **Website:** [lexiapps.dev](https://lexiapps.dev/)
+- **itch.io:** [lexiapps.itch.io/lexi-game-translator](https://lexiapps.itch.io/lexi-game-translator)
+- **Discord:** [discord.gg/HN9eWThUn2](https://discord.gg/HN9eWThUn2)
+- **Patreon:** [patreon.com/cw/LexiApps](https://www.patreon.com/cw/LexiApps)
+- **Buy Me a Coffee:** [buymeacoffee.com/lexiapps](https://buymeacoffee.com/lexiapps)
