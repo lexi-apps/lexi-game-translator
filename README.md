@@ -8,9 +8,9 @@
 
 <img src="assets/cards/card-hero.png" alt="Lexi Game Translator supporting 18 game engines with automatic detection" width="100%">
 
-[![Basic Plan](https://img.shields.io/badge/Basic-Free-success)](https://github.com/lexi-apps/lexi-renpy-translator/releases/latest)
-[![Latest release](https://img.shields.io/github/v/release/lexi-apps/lexi-renpy-translator)](https://github.com/lexi-apps/lexi-renpy-translator/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/lexi-apps/lexi-renpy-translator/total)](https://github.com/lexi-apps/lexi-renpy-translator/releases)
+[![Basic Plan](https://img.shields.io/badge/Basic-Free-success)](https://github.com/lexi-apps/lexi-game-translator/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/lexi-apps/lexi-game-translator)](https://github.com/lexi-apps/lexi-game-translator/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/lexi-apps/lexi-game-translator/total)](https://github.com/lexi-apps/lexi-game-translator/releases)
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-0078D6)
 [![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?logo=discord&logoColor=white)](https://discord.gg/HN9eWThUn2)
 [![Telegram](https://img.shields.io/badge/Telegram-Join%20Channel-26A5E4?logo=telegram&logoColor=white)](https://t.me/lexi_apps)
@@ -19,7 +19,7 @@
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/lexiapps)
 [![Website](https://img.shields.io/badge/Website-lexiapps.dev-ff5a36)](https://lexiapps.dev/lexi-game-translator/)
 
-### [⬇️ Download Lexi for Windows](https://github.com/lexi-apps/lexi-renpy-translator/releases/latest)
+### [⬇️ Download Lexi for Windows](https://github.com/lexi-apps/lexi-game-translator/releases/latest)
 *Windows 10 / 11 (64-bit) · [Website](https://lexiapps.dev/lexi-game-translator/) · [itch.io](https://lexiapps.itch.io/lexi-game-translator) · [Discord](https://discord.gg/HN9eWThUn2) · [Telegram](https://t.me/lexi_apps)*
 
 </div>
@@ -187,7 +187,7 @@ Choose the plan that fits your workflow:
 
 ## Getting Started
 
-1. **Download:** Grab the latest Windows installer from the [Releases page](https://github.com/lexi-apps/lexi-renpy-translator/releases/latest).
+1. **Download:** Grab the latest Windows installer from the [Releases page](https://github.com/lexi-apps/lexi-game-translator/releases/latest).
 2. **Install:** Run the installer (per-user install, no administrator permissions required).
 3. **Open:** Launch Lexi and start using Basic immediately with no account or login.
 4. **Drop a game folder:** Lexi automatically detects the engine, counts translatable lines, and checks your translation memory.
@@ -229,7 +229,7 @@ No. Standard AI (bring your own API key stored in Windows Credential Manager, or
 Lexi does not lock. Basic continues working with all 18 engines, free machine translation, MTranServer, and Free Standard AI; only Lexi Pro features turn off.
 
 #### Windows SmartScreen warns me when I run the installer. Is that normal?
-Windows may show "Windows protected your PC" the first time you run the installer because the binary is not code-signed yet (code-signing certificates are paid). Each release includes SHA-256 checksums and is checked before publishing. Click **More info**, then **Run anyway**, and always download from the [official GitHub releases page](https://github.com/lexi-apps/lexi-renpy-translator/releases).
+Windows may show "Windows protected your PC" the first time you run the installer because the binary is not code-signed yet (code-signing certificates are paid). Each release includes SHA-256 checksums and is checked before publishing. Click **More info**, then **Run anyway**, and always download from the [official GitHub releases page](https://github.com/lexi-apps/lexi-game-translator/releases).
 
 #### How does Lexi protect my game files?
 Before writing translations, font patches, `.lexipatch` packages, save edits, or translated images, Lexi creates an automatic local SHA-256 backup of the affected files so you can restore your originals in one click from the Backups panel.
@@ -244,7 +244,7 @@ Yes. You can turn off automatic update checks anytime in Settings.
 - **In the app:** open **About → Report a problem** (secrets and Windows usernames are automatically redacted).
 - **Discord:** join the community on [Discord](https://discord.gg/HN9eWThUn2).
 - **Telegram:** follow updates on [Telegram](https://t.me/lexi_apps).
-- **GitHub Issues:** open an issue on [GitHub Issues](https://github.com/lexi-apps/lexi-renpy-translator/issues) with your Windows version, game engine, and translation engine.
+- **GitHub Issues:** open an issue on [GitHub Issues](https://github.com/lexi-apps/lexi-game-translator/issues) with your Windows version, game engine, and translation engine.
 - **Get Lexi Pro or support development:** one-time Lifetime license on [itch.io](https://lexiapps.itch.io/lexi-pro-lifetime), [Buy Me a Coffee](https://buymeacoffee.com/lexiapps/e/603903), [Patreon Shop](https://www.patreon.com/LexiApps/posts/lexi-pro-one-176639487), or [Direct Crypto (`lexiapps.dev`)](https://lexiapps.dev/lexi-game-translator/#support), or optional monthly membership on [Patreon](https://www.patreon.com/cw/LexiApps).
 
 ---
@@ -285,7 +285,7 @@ Lexi Game Translator is closed-source software. The source code is not part of t
 - **İsteğe bağlı 3 günlük Pro denemesi:** Her bilgisayarda bir kez uygulama içinden başlatılabilir; süre dolunca program kilitlenmez, Basic çalışmaya devam eder.
 
 #### Hızlı Başlangıç
-1. [Releases](https://github.com/lexi-apps/lexi-renpy-translator/releases/latest) sayfasından Windows kurulum dosyasını indirin.
+1. [Releases](https://github.com/lexi-apps/lexi-game-translator/releases/latest) sayfasından Windows kurulum dosyasını indirin.
 2. Kurulumu çalıştırın (yönetici yetkisi gerekmez). Windows SmartScreen çıkarsa **Ek bilgi → Yine de çalıştır** seçeneğini kullanın.
 3. Lexi'yi açın, oyun klasörünü bırakın, hedef dili ve çeviri motorunu seçip çeviriyi başlatın.
 
