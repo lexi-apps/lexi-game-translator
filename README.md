@@ -13,7 +13,6 @@
 [![Downloads](https://img.shields.io/github/downloads/lexi-apps/lexi-game-translator/total)](https://github.com/lexi-apps/lexi-game-translator/releases)
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20%7C%20Linux%20%2F%20Steam%20Deck%20(Beta)%20%7C%20Android%20ARM64-0078D6)
 [![Store](https://img.shields.io/badge/Store-lexiapps.dev%2Fstore-ff5a26)](https://lexiapps.dev/store/)
-[![Refund Policy](https://img.shields.io/badge/Refund%20Policy-14%20Days-10b981)](https://lexiapps.dev/refund-policy/)
 [![itch.io](https://img.shields.io/badge/itch.io-Lexi%20Apps™-FA5C5C?logo=itch.io&logoColor=white)](https://lexiapps.itch.io/lexi-game-translator)
 [![Patreon](https://img.shields.io/badge/Patreon-Pro%20Monthly-F96854?logo=patreon&logoColor=white)](https://www.patreon.com/cw/LexiApps)
 [![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?logo=discord&logoColor=white)](https://discord.gg/HN9eWThUn2)
@@ -22,7 +21,7 @@
 
 ### [Download Lexi Game Translator™ (Windows · Linux / Steam Deck Beta · Android APK)](https://lexiapps.dev/download/)
 *[GitHub Releases](https://github.com/lexi-apps/lexi-game-translator/releases/latest) · [Windows Setup (~141.1 MiB)](https://downloads.lexiapps.dev/Lexi-Game-Translator-Setup-latest.exe) · [Linux AppImage (~65.9 MiB)](https://downloads.lexiapps.dev/Lexi-Game-Translator-latest-x86_64.AppImage) · [Linux .tar.gz (~69.5 MiB)](https://downloads.lexiapps.dev/Lexi-Game-Translator-latest-linux-x86_64.tar.gz) · [Android ARM64 APK (~50.7 MiB)](https://downloads.lexiapps.dev/Lexi-Game-Translator-latest.apk)*
-*[Website](https://lexiapps.dev/lexi-game-translator/) · [Steam Deck Guide](https://lexiapps.dev/steam-deck-game-translation-guide/) · [Store](https://lexiapps.dev/store/) · [14-Day Refund Policy](https://lexiapps.dev/refund-policy/) · [itch.io](https://lexiapps.itch.io/lexi-game-translator) · [Discord](https://discord.gg/HN9eWThUn2) · [Telegram](https://t.me/lexi_apps)*
+*[Website](https://lexiapps.dev/lexi-game-translator/) · [Steam Deck Guide](https://lexiapps.dev/steam-deck-game-translation-guide/) · [Store](https://lexiapps.dev/store/) · [itch.io](https://lexiapps.itch.io/lexi-game-translator) · [Discord](https://discord.gg/HN9eWThUn2) · [Telegram](https://t.me/lexi_apps)*
 
 </div>
 
@@ -161,7 +160,6 @@ Unlimited free machine translation, offline CPU MTranServer, Free Standard AI wi
 
 - **3-Day Free Pro Trial:** Start an optional in-app 3-day Lexi Pro™ trial with **no card required**.
 - **Authorized Merchant of Record (Whop):** Primary checkout at [lexiapps.dev/store/](https://lexiapps.dev/store/) supports Card, Apple Pay, Google Pay, Crypto, and local payment methods with instant key delivery at [`lexiapps.dev/store/thanks/`](https://lexiapps.dev/store/thanks/) (receipt lookup via `#recover`).
-- **14-Day Refund Policy:** All purchases are covered by our transparent **[14-day refund policy](https://lexiapps.dev/refund-policy/)** (Whop handles taxes, invoicing, and buyer refund processing; support responds within 2 business days at **`hello@lexiapps.dev`**). Statutory consumer rights under EU Directive 2011/83/EU (Art. 16(m)), UK Consumer Contracts Regulations 2013 (Reg. 37), and Turkish Law No. 6502 are respected.
 - **No Lock-In:** When a trial or monthly plan ends, Basic keeps working with all 18 desktop/Linux engines (5-engine APK patch + Live OCR on Android), free MT, MTranServer, and BYOK/local AI.
 
 ---
@@ -198,8 +196,8 @@ Unlimited free machine translation, offline CPU MTranServer, Free Standard AI wi
 
 ## Support, Policies & More from Lexi Apps™
 
-- **Official Support & Refund Inquiries:** **`hello@lexiapps.dev`** *(response within 2 business days)*
-- **Legal:** [14-Day Refund Policy](https://lexiapps.dev/refund-policy/) · [Terms](https://lexiapps.dev/lexi-game-translator/terms) · [Privacy](https://lexiapps.dev/lexi-game-translator/privacy)
+- **Official Support:** **`hello@lexiapps.dev`** *(response within 2 business days)*
+- **Legal:** [Terms](https://lexiapps.dev/lexi-game-translator/terms) · [Privacy](https://lexiapps.dev/lexi-game-translator/privacy)
 - **Community & Bug Reports:** In-app **About → Report a problem** · [GitHub Issues](https://github.com/lexi-apps/lexi-game-translator/issues) · [Discord](https://discord.gg/HN9eWThUn2) · [Telegram](https://t.me/lexi_apps) · [YouTube](https://www.youtube.com/@Lexiapps)
 - **Other Lexi Apps™ Tools:**
   - **[LexiDictate](https://lexiapps.dev/lexi-dictate/)** ([GitHub](https://github.com/lexi-apps/lexi-dictate)): Fast system-wide voice dictation and on-screen selection translation for Windows.
@@ -224,6 +222,6 @@ Lexi Game Translator™ is closed-source software. This repository hosts officia
 - **Linux ve Steam Deck (Beta):** Wine gerektirmeyen yerel **`AppImage` (`~65,9 MiB`)** ve taşınabilir **`.tar.gz` (`~69,5 MiB`)** + `launch_lexi_gaming.sh`; 18 oyun motoru, yalnızca `127.0.0.1`'e açık güvenli `--web` modu, tarayıcı içi **HTML5 `<canvas>` Görsel Stüdyo**, Steam/Proton `compatdata` keşfi ve tek kare RapidOCR-v4. *(Sürekli DXGI Canlı OCR, `Alt+Shift+E` ve Qt LaMa HD yalnızca Windows'tadır.)*
 - **Android (`arm64-v8a`, Android 8.0+):** Resmî doğrudan sideload APK (`~50,7 MiB`, `targetSdk 35`, 16 KB hizalı; **henüz Google Play'de değildir** — PC veya root gerekmez). **Yol A:** 5 motorda çevrim dışı kalıcı APK yeniden paketleme (`Ren'Py 7/8`, `RPG Maker MV/MZ`, `HTML/Twine`, `TyranoScript/TyranoBuilder`). **Yol B:** Her oyun için Evrensel Canlı Ekran OCR (cihaz içi **Google ML Kit v2 yalnızca OCR** yapar; ekran görüntüleri telefon dışına çıkmaz; çevrim içi/anti-cheat oyunlar yalnızca Canlı OCR ile okunur). Yeni K02 simge, 8 renk dünyası (`Noir / Kitsune` dâhil), 13 ara yüz dili (RTL Arapça dâhil), konuşan `Lexi™` maskot, Wi-Fi QR yama alıcısı ve çift aynalı Ed25519 + SHA-256 + sertifika doğrulamalı güncelleyici.
 - **macOS:** Henüz desteklenmemektedir.
-- **Fiyatlandırma ve İade:** **Basic süresiz ücretsizdir.** İsteğe bağlı **Lexi Pro™** uygulama içi kartsız 3 gün ücretsiz denenebilir; Ömür Boyu lansman fiyatı **`$19.99`** (normal `$40`, **`+10.000` bonus kullanım birimi**, **1 cihaz = 1 lisans — Windows, Linux/Steam Deck Beta VEYA Android**), Aylık **`$6/ay`**. İsteğe bağlı **Bulut Çeviri Kullanım Paketleri** (aylık abonelik yok, kullandıkça öde): Starter `25.000` (`$4.99`), Popular `65.000` (`$9.99`), Studio `150.000` (`$19.99`); Fast `1` birim / 150 karakter, Quality `2` birim / 150 karakter, TM/Sözlük `0` birim, `10` satır ücretsiz önizleme. Birincil mağaza: **Whop MoR** ([lexiapps.dev/store/](https://lexiapps.dev/store/)) · İkincil PayPal: [itch.io](https://lexiapps.itch.io/lexi-pro-lifetime) & [Patreon](https://www.patreon.com/cw/LexiApps). **14 günlük açık iade politikası:** [lexiapps.dev/tr/refund-policy/](https://lexiapps.dev/tr/refund-policy/) · İletişim: **`hello@lexiapps.dev`**.
+- **Fiyatlandırma:** **Basic süresiz ücretsizdir.** İsteğe bağlı **Lexi Pro™** uygulama içi kartsız 3 gün ücretsiz denenebilir; Ömür Boyu lansman fiyatı **`$19.99`** (normal `$40`, **`+10.000` bonus kullanım birimi**, **1 cihaz = 1 lisans — Windows, Linux/Steam Deck Beta VEYA Android**), Aylık **`$6/ay`**. İsteğe bağlı **Bulut Çeviri Kullanım Paketleri** (aylık abonelik yok, kullandıkça öde): Starter `25.000` (`$4.99`), Popular `65.000` (`$9.99`), Studio `150.000` (`$19.99`); Fast `1` birim / 150 karakter, Quality `2` birim / 150 karakter, TM/Sözlük `0` birim, `10` satır ücretsiz önizleme. Birincil mağaza: **Whop MoR** ([lexiapps.dev/store/](https://lexiapps.dev/store/)) · İkincil PayPal: [itch.io](https://lexiapps.itch.io/lexi-pro-lifetime) & [Patreon](https://www.patreon.com/cw/LexiApps). İletişim: **`hello@lexiapps.dev`**.
 
 </details>
