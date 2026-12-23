@@ -6,7 +6,7 @@
 
 **One translator across Windows, Linux / Steam Deck (Beta) & Android ARM64 APK. 18 PC engines. 5-engine on-device APK patcher. Universal Live Screen OCR. Save Editor. Smart Patch `.lexipatch`. Offline Image Studio. Local Whisper Subtitles. 13 UI languages — Free Basic forever.**
 
-<img src="assets/android_3platform_banner_web_en.jpg" alt="Lexi Game Translator™ on Windows, Linux / Steam Deck, and Android ARM64 APK with K02 Kitsune icon and Noir / Kitsune theme" width="100%">
+<img src="assets/cards/lexi-hero.jpg" alt="Lexi Game Translator™: your games, in your language, on Windows, Linux / Steam Deck and Android" width="100%">
 
 [![Basic Plan](https://img.shields.io/badge/Basic-Free%20Forever-success)](https://lexiapps.dev/download/)
 [![Latest release](https://img.shields.io/github/v/release/lexi-apps/lexi-game-translator)](https://github.com/lexi-apps/lexi-game-translator/releases/latest)
@@ -20,7 +20,7 @@
 [![Website](https://img.shields.io/badge/Website-lexiapps.dev-ff5a36)](https://lexiapps.dev/lexi-game-translator/)
 
 ### [Download Lexi Game Translator™ (Windows · Linux / Steam Deck Beta · Android APK)](https://lexiapps.dev/download/)
-*[GitHub Releases](https://github.com/lexi-apps/lexi-game-translator/releases/latest) · [Windows Setup (~149.4 MiB)](https://downloads.lexiapps.dev/Lexi-Game-Translator-Setup-latest.exe) · [Linux AppImage (~74.8 MiB)](https://downloads.lexiapps.dev/Lexi-Game-Translator-latest-x86_64.AppImage) · [Linux .tar.gz (~78.9 MiB)](https://downloads.lexiapps.dev/Lexi-Game-Translator-latest-linux-x86_64.tar.gz) · [Android ARM64 APK (~50.9 MiB)](https://downloads.lexiapps.dev/Lexi-Game-Translator-latest.apk)*
+*[GitHub Releases](https://github.com/lexi-apps/lexi-game-translator/releases/latest) · [Windows Setup (~149.6 MiB)](https://downloads.lexiapps.dev/Lexi-Game-Translator-Setup-latest.exe) · [Linux AppImage (~75.3 MiB)](https://downloads.lexiapps.dev/Lexi-Game-Translator-latest-x86_64.AppImage) · [Linux .tar.gz (~79.3 MiB)](https://downloads.lexiapps.dev/Lexi-Game-Translator-latest-linux-x86_64.tar.gz) · [Android ARM64 APK (~51.0 MiB)](https://downloads.lexiapps.dev/Lexi-Game-Translator-latest.apk)*
 *[Website](https://lexiapps.dev/lexi-game-translator/) · [Steam Deck Guide](https://lexiapps.dev/steam-deck-game-translation-guide/) · [Store](https://lexiapps.dev/store/) · [itch.io](https://lexiapps.itch.io/lexi-game-translator) · [Discord](https://discord.gg/HN9eWThUn2) · [Telegram](https://t.me/lexi_apps)*
 
 </div>
@@ -38,8 +38,8 @@
 | Platform | Status | What Works | Honest Boundaries |
 |---|---|---|---|
 | **Windows 10 / 11 (`x64`)** | **Full** | All **18 engines**, **Desktop UI v2 (Svelte 5)** (PySide6 + QtWebEngine, 60-FPS Safe Graphics, K02 Kitsune icon, 8 color worlds incl. `Noir / Kitsune`, 13-language desktop `Lexi™` mascot voices) + optional loopback `--web` mode, continuous DXGI **Live Screen OCR** overlay (PP-OCRv5/Multi-ROI/Yomitan/Anki), global `Alt+Shift+E` quick line fix, **Qt LaMa HD Image Studio**, Live TTS, Save Editor & Diff, RPGM `F10` Playtest Helper, local Whisper subtitles, JoiPlay/Steam Deck packer | Full desktop feature set |
-| **Linux & Steam Deck (`x86_64`)** | **Beta** | Native **AppImage** (`~74.8 MiB`) & portable **`.tar.gz`** (`~78.9 MiB`) + `launch_lexi_gaming.sh` (no Wine needed), all **18 engines**, native POSIX ELF64 **Unreal Oodle (`.so`)** support, loopback-only `--web` mode (`127.0.0.1`, **Desktop UI v2 Svelte 5**), browser **HTML5 `<canvas>` Image Studio**, Proton `compatdata` Save Editor discovery, local Ollama/LM Studio/MTranServer, BYOK, Lexi AI, and single-frame RapidOCR-v4 | Continuous DXGI Live OCR, global `Alt+Shift+E`, and Qt LaMa HD Image Studio are **Windows-only** |
-| **Android (`arm64-v8a`)** | **Official APK** | Direct official sideload APK (`~50.9 MiB`, Android 8.0+, `targetSdk 35`, 16 KB page-size aligned; no PC, no root). **Path A:** offline APK repacking for **5 engines** (Ren'Py 7/8, RPG Maker MV, RPG Maker MZ, HTML/Twine, TyranoScript/TyranoBuilder). **Path B:** **Universal Live Screen OCR** overlay for any game (Unity, Unreal, Godot, EasyRPG, JP visual novels, online/anti-cheat). Dual-mirror **Ed25519 + SHA-256 + signing-certificate-verified** auto-updater, fail-closed Android Keystore & isolated `:checkout` process, K02 Kitsune icon, `Noir / Kitsune` (8 color worlds), 13 UI languages (full RTL Arabic), talking **Lexi™** mascot, Wi-Fi QR patch receiver | **Not on Google Play yet** (direct official sideload APK). Google ML Kit v2 performs **on-device offline OCR only** (not offline translation; screenshots stay on device). Online/anti-cheat games use **Live OCR only** (never patched). Full 18-engine offline file patching is on Windows & Linux |
+| **Linux & Steam Deck (`x86_64`)** | **Beta** | Native **AppImage** (`~75.3 MiB`) & portable **`.tar.gz`** (`~79.3 MiB`) + `launch_lexi_gaming.sh` (no Wine needed), all **18 engines**, native POSIX ELF64 **Unreal Oodle (`.so`)** support, loopback-only `--web` mode (`127.0.0.1`, **Desktop UI v2 Svelte 5**), browser **HTML5 `<canvas>` Image Studio**, Proton `compatdata` Save Editor discovery, local Ollama/LM Studio/MTranServer, BYOK, Lexi AI, and single-frame RapidOCR-v4 | Continuous DXGI Live OCR, global `Alt+Shift+E`, and Qt LaMa HD Image Studio are **Windows-only** |
+| **Android (`arm64-v8a`)** | **Official APK** | Direct official sideload APK (`~51.0 MiB`, Android 8.0+, `targetSdk 35`, 16 KB page-size aligned; no PC, no root). **Path A:** offline APK repacking for **5 engines** (Ren'Py 7/8, RPG Maker MV, RPG Maker MZ, HTML/Twine, TyranoScript/TyranoBuilder). **Path B:** **Universal Live Screen OCR** overlay for any game (Unity, Unreal, Godot, EasyRPG, JP visual novels, online/anti-cheat). Dual-mirror **Ed25519 + SHA-256 + signing-certificate-verified** auto-updater, fail-closed Android Keystore & isolated `:checkout` process, K02 Kitsune icon, `Noir / Kitsune` (8 color worlds), 13 UI languages (full RTL Arabic), talking **Lexi™** mascot, Wi-Fi QR patch receiver | **Not on Google Play yet** (direct official sideload APK). Google ML Kit v2 performs **on-device offline OCR only** (not offline translation; screenshots stay on device). Online/anti-cheat games use **Live OCR only** (never patched). Full 18-engine offline file patching is on Windows & Linux |
 | **macOS** | **Not supported** | — | Not currently supported |
 
 ---
@@ -48,7 +48,7 @@
 
 ### Official Android ARM64 APK — No PC, No Root
 
-Play games in your language right on Android (`8.0+`, `arm64-v8a`, `~50.9 MiB`, direct official sideload APK — not on Google Play yet):
+Play games in your language right on Android (`8.0+`, `arm64-v8a`, `~51.0 MiB`, direct official sideload APK — not on Google Play yet):
 
 - **Path A — Permanent Offline APK Repacking (5 engines):** Ren'Py 7/8, RPG Maker MV, RPG Maker MZ, HTML/Twine, and TyranoScript/TyranoBuilder. Extracts only scripts and cover art, streams media aligned (`4B/16KB`), applies auto font/RTL patching, and signs locally on-device with official **Google `apksig`** (`v1+v2+v3`). Translated games play offline afterward.
 - **Path B — Universal Live Screen OCR Overlay:** Works over Unity (Mono/IL2CPP), Unreal, Godot, EasyRPG, Japanese visual novels, and online/anti-cheat games without modifying game files. Powered by on-device **Google ML Kit Text Recognition v2** (`Auto / Latin / JA / KO / ZH` — **offline OCR only; screenshots stay on your phone**), with a click-through floating bubble, draggable ROI, `Scan Screen` batch choice/menu scanning, thermal guard, and optional Android TTS (`0.75x–1.50x`).
@@ -63,7 +63,7 @@ Translate all 18 game engines natively on Linux and SteamOS — no Wine, no Prot
 
 <img src="assets/linux_steamdeck_banner_en.jpg" alt="Lexi Game Translator™ Beta on Linux and Steam Deck — native AppImage and portable tar.gz across 18 engines with no Wine needed" width="100%">
 
-- **Two native 64-bit Linux packages (`x86_64`, `glibc 2.35+`):** Grab the single-file **[AppImage](https://downloads.lexiapps.dev/Lexi-Game-Translator-latest-x86_64.AppImage)** (`~74.8 MiB`) for Ubuntu 22.04+, Linux Mint 22+, SteamOS 3, Fedora, and Arch — or the **[portable `.tar.gz`](https://downloads.lexiapps.dev/Lexi-Game-Translator-latest-linux-x86_64.tar.gz)** (`~78.9 MiB`), which includes the Steam Deck Gaming Mode launcher script (`launch_lexi_gaming.sh`).
+- **Two native 64-bit Linux packages (`x86_64`, `glibc 2.35+`):** Grab the single-file **[AppImage](https://downloads.lexiapps.dev/Lexi-Game-Translator-latest-x86_64.AppImage)** (`~75.3 MiB`) for Ubuntu 22.04+, Linux Mint 22+, SteamOS 3, Fedora, and Arch — or the **[portable `.tar.gz`](https://downloads.lexiapps.dev/Lexi-Game-Translator-latest-linux-x86_64.tar.gz)** (`~79.3 MiB`), which includes the Steam Deck Gaming Mode launcher script (`launch_lexi_gaming.sh`).
 - **Secure loopback-only `--web` mode (Desktop UI v2 — Svelte 5):** Binds strictly to `127.0.0.1` with a one-time session token, `HttpOnly` cookie, and CSRF protection — closed to LAN and opened straight in your system browser at native 60–240 Hz (also available on Windows via `--web`).
 - **Full 18-engine translation, Linux Unreal Oodle (`.so`), browser Image Studio & Proton support:** Includes fast linear scanning, translation, QA checks, per-game isolated Line Editor, Glossary, Translation Memory, `.lexipatch` export/install, automatic SHA-256 backups, Save Editor (with automatic Steam/Proton `compatdata` save discovery), native POSIX ELF64 **Unreal Oodle (`.so`)** archive support, browser **HTML5 `<canvas>` Image Studio**, BYOK cloud AI (system Secret Service keyring with encrypted `ChaCha20-Poly1305` vault fallback), local `Ollama` / `LM Studio` / `MTranServer`, optional Lexi AI usage packs, single-frame RapidOCR-v4, and Ed25519 + SHA-256 verified updates.
 - **Honest platform note (Beta):** Continuous DXGI Live Screen OCR overlay, global `Alt+Shift+E` quick line fix, and Qt desktop LaMa HD Image Studio remain **Windows-only**.
@@ -76,13 +76,13 @@ For Unity and Unreal games, Lexi Autopilot installs and wires runtime translatio
 - **Unreal Engine 4 & 5:** UE4SS Autopilot & Live Bridge, **Oodle & Zstd `.pak`** extraction with a 1-click Oodle DLL picker on Windows and native POSIX ELF64 `.so` support on Linux/Steam Deck, a read-only **UE 5.0–5.6 IoStore (`.utoc`/`.ucas`)** `.locres`/`.po` reader with `.sig` signature detection, and automatic `.ufont` font patching (including CJK, Korean, and Arabic).
 - **Godot 3 & Godot 4:** Pure-Python Godot 4 **`OptimizedTranslation`** reader, packed/embedded single-EXE `.pck` scanning, and a non-destructive, zero-`.pck` **`override.cfg`** runtime patcher.
 
-<img src="assets/cards/card-autopilot.png" alt="Autopilot and Live Bridge setup for Unity and Unreal games alongside clean UI for standard engines" width="100%">
+<img src="assets/cards/lexi-engines.jpg" alt="18 supported game engines in one translator" width="100%">
 
 ### Three clicks to play
 
 Drop the game folder, pick your target language and translation engine, watch live progress in the modular **Desktop UI v2 (Svelte 5)** workspace with zero-freeze async tools, and launch straight from your Game Shelf.
 
-<img src="assets/cards/card-workflow.png" alt="Three clicks to play: drop folder, watch live translation progress, and play in your language" width="100%">
+<img src="assets/cards/lexi-ready.jpg" alt="A finished translation on the Lexi main screen, ready to play" width="100%">
 
 ### Free Standard AI, Offline CPU, AI Studio v2 & Optional Cloud Translation Usage Packs
 
@@ -91,8 +91,10 @@ Drop the game folder, pick your target language and translation engine, watch li
 - **AI Studio v2, Quality Refiner & Batch API (Lexi Pro™):** Adds Character Relationship/Register & Tone Matrix, Context Bible, `50%` OpenAI/Gemini Batch API support, parallel dual-lane scene routing, automatic second-pass repair, the **Quality Refiner** (flagging Register Drift, Gender Mismatch, MT-Smell, and UI Budget Overflow), and Two-Stage `Draft -> Polish`.
 - **Optional Cloud Translation Usage Packs (Pay-As-You-Go, No Monthly Subscription):** Skip API keys and local GPU setup. Test **10 lines free** on your own game inside Lexi™ first. These closed-loop packs are strictly for metered cloud translation inside **Lexi Game Translator™** (non-cash, non-transferable; redeem via usage key, view remaining usage units, and add a usage pack anytime):
   - **Rates:** **`Lexi AI Fast`:** `1` usage unit / `150` chars · **`Lexi AI Quality`:** `2` usage units / `150` chars · **TM / Glossary / cached lines:** `0` usage units.
-  - **One-Time Packs:** Starter `25,000` (`$4.99`) · Popular `65,000` (`$9.99`) · Studio `150,000` (`$19.99`).
+  - **One-Time Packs:** Starter `50,000` (`$4.99`) · Popular `130,000` (`$9.99`) · Studio `300,000` (`$19.99`).
   - **Official Store (Whop MoR):** [lexiapps.dev/store/#credits](https://lexiapps.dev/store/#credits) · **Secondary PayPal (itch.io):** [Starter](https://lexiapps.itch.io/lexi-ai-credits-starter) · [Popular](https://lexiapps.itch.io/lexi-ai-credits-popular) · [Studio](https://lexiapps.itch.io/lexi-ai-credits-studio).
+
+<img src="assets/cards/lexi-credits.jpg" alt="Lexi AI credit packs: Starter 50,000, Popular 130,000 and Studio 300,000, twice the credits for the same price" width="100%">
 
 ### Smart Patch (`.lexipatch`), Image Studio, Save Editor & Subtitles
 
@@ -106,31 +108,31 @@ Drop the game folder, pick your target language and translation engine, watch li
 
 Automatic font patching adds compatible fonts for Turkish and European accented Latin, Cyrillic, Greek, Vietnamese, Arabic/Hebrew, Japanese, Korean, Chinese, Thai, and Hindi so text renders cleanly instead of empty boxes.
 
-<img src="assets/cards/card-fonts.png" alt="Before and after automatic font patch showing Japanese and Korean letters instead of empty boxes" width="100%">
+<img src="assets/cards/lexi-fonts.jpg" alt="Before and after automatic font patch showing Japanese and Korean letters instead of empty boxes" width="100%">
 
 ### Names stay names
 
 Character names, speaker tags, choices, event/quest references, and formatting codes stay protected.
 
-<img src="assets/cards/card-names.png" alt="Character name Rose preserved during translation instead of being translated as a flower" width="100%">
+<img src="assets/cards/lexi-names.jpg" alt="Character name Rose preserved during translation instead of being translated as a flower" width="100%">
 
 ### 13 app languages — including native right-to-left Arabic
 
 Translate into 30+ languages and use Lexi™ itself in **13 built-in interface languages**: English, Türkçe, العربية (full RTL), Русский, 中文, 日本語, Español, Português (Brasil), Deutsch, Français, 한국어, Polski, and Bahasa Indonesia.
 
-<img src="assets/cards/card-languages.png" alt="Same game line translated into six languages alongside native right-to-left Arabic app interface and 13 interface language badges" width="100%">
+<img src="assets/cards/lexi-languages.jpg" alt="The 13 interface languages of Lexi, including Arabic with a right-to-left layout" width="100%">
 
 ### 8 color worlds — including Noir / Kitsune & light themes
 
 Switch between the high-contrast **`Noir / Kitsune`** theme (obsidian black, pearl-white rim, ember orange), `Game Color (Auto)`, 5 additional accent worlds, and desktop light themes (`Paper Light` & `Daylight Light`). Run quality checks, fix flagged lines with **Retranslate Problems**, use the per-game isolated **Compact Editor** with combined file/text search, import/export CSV (or `.xlsx`/`.po` in Pro), or share a `.lexipatch` / `.zip`.
 
-<img src="assets/cards/card-themes.png" alt="Dark and light themes, live quality check, line editor, CSV import/export, and 1-click patch export" width="100%">
+<img src="assets/cards/lexi-editor.jpg" alt="The Lexi editor with flagged lines and the original text side by side" width="100%">
 
 ### Free to start. Safe by design.
 
 Unlimited free machine translation, offline CPU MTranServer, Free Standard AI with encrypted local API key storage or local models, automatic SHA-256 backups before writing, Anti-Cheat Safety Shield (10 systems), and built-in translation memory so game updates only translate new or changed lines.
 
-<img src="assets/cards/card-safe.png" alt="Free built-in engines, automatic backups, translation memory, and optional AI providers with cost cap" width="100%">
+<img src="assets/cards/lexi-safe.jpg" alt="Free translation, automatic backups, translation memory, your own AI key, offline use and anti-cheat check" width="100%">
 
 ---
 
@@ -138,7 +140,7 @@ Unlimited free machine translation, offline CPU MTranServer, Free Standard AI wi
 
 | Engine Family | Supported Versions / Formats | How Lexi™ Handles It |
 |---|---|---|
-| **Ren'Py** | `.rpy`, compiled `.rpyc`, `.rpa` archives (7 & 8) | Native `tl/<language>/` output, official menu translations, auto font patch, language switcher, Smart Patch `.lexipatch`, **Android APK patch** |
+| **Ren'Py** | `.rpy`, compiled `.rpyc`, `.rpa` archives (7 & 8) | Native `tl/<language>/` output, official menu translations, auto font patch, language switcher, Smart Patch `.lexipatch`, **Android APK patch**, launch check after translation (Windows/Linux) |
 | **RPG Maker (Modern)** | RPG Maker MV, RPG Maker MZ (`package.nw`, EVB `.exe`, external loc/YAML) | Native JSON/JS extraction & write-back, 2-phase glossary, control-code & quest protection, auto word-wrap & font patch, **Android APK patch** |
 | **RPG Maker (Classic)** | RPG Maker VX Ace, VX, XP, 2000 / 2003 | Native script/map/database extraction & write-back with SHA-256 backup (Windows/Linux) |
 | **Unity** | Unity Mono, IL2CPP & **Unity 6 IL2CPP** | Autopilot & Live Bridge (BepInEx runtime bridge + 1-click OS font), Localization CSV/`StringTable`, Yarn Spinner, live textures (Win/Linux); **Android Live OCR** |
@@ -156,7 +158,7 @@ Unlimited free machine translation, offline CPU MTranServer, Free Standard AI wi
 | **Lexi Basic** | **Free forever** | All **18 engines** on Windows & Linux (**5-engine APK patch + Universal Live Screen OCR** on Android), free MT, local `Ollama` / `LM Studio` / `llama.cpp` / `MTranServer`, BYOK, auto font patching, SHA-256 backups, Anti-Cheat Safety Shield, Save Editor, and a **10-line free Lexi AI preview**. | Free download at [lexiapps.dev/download/](https://lexiapps.dev/download/) |
 | **Lexi Pro™ (Lifetime)** | **$19.99 one-time** *(launch price; regular $40)* | Everything in Basic + **`+10,000` bonus usage units**, AI Studio v2, `50%` Batch API, Quality Refiner, Smart Version Migrator, Crash Detective, Live TTS, `Alt+Shift+E` (Win), Continuous Live OCR Pro (Win), LaMa HD Image Studio (Win), Save Diff, RPGM `F10` Playtest Helper, local Whisper subtitles, Fuzzy TM, `.xlsx`/`.po`, Term Consistency Scanner, JoiPlay & Steam Deck packs. **1 device = 1 license (Windows, Linux / Steam Deck Beta, OR Android).** | **Primary (Whop MoR):** [lexiapps.dev/store/#pro](https://lexiapps.dev/store/#pro)<br>**Secondary PayPal:** [itch.io](https://lexiapps.itch.io/lexi-pro-lifetime) · [Patreon](https://www.patreon.com/LexiApps/posts/lexi-pro-one-176639487) |
 | **Lexi Pro™ (Monthly)** | **$6 / mo** | Same Pro feature set with monthly flexibility (cancel anytime; Basic stays free forever; bonus usage units apply to Lifetime only). **1 device = 1 license (Windows, Linux / Steam Deck Beta, OR Android).** | **Primary (Whop MoR):** [lexiapps.dev/store/#pro](https://lexiapps.dev/store/#pro)<br>**Secondary PayPal:** [Patreon](https://www.patreon.com/cw/LexiApps) |
-| **Cloud Translation Usage Packs** *(Optional)* | **Pay-as-you-go** *(no monthly subscription)* | Closed-loop metered cloud translation inside Lexi Game Translator™ (`Fast`: **1 unit / 150 chars**, `Quality`: **2 units / 150 chars**, TM/Glossary: **0 units**). Test **10 lines free** first. Packs: Starter `25,000` (`$4.99`) · Popular `65,000` (`$9.99`) · Studio `150,000` (`$19.99`). | **Primary (Whop MoR):** [lexiapps.dev/store/#credits](https://lexiapps.dev/store/#credits)<br>**Secondary PayPal:** [Starter](https://lexiapps.itch.io/lexi-ai-credits-starter) · [Popular](https://lexiapps.itch.io/lexi-ai-credits-popular) · [Studio](https://lexiapps.itch.io/lexi-ai-credits-studio) |
+| **Cloud Translation Usage Packs** *(Optional)* | **Pay-as-you-go** *(no monthly subscription)* | Closed-loop metered cloud translation inside Lexi Game Translator™ (`Fast`: **1 unit / 150 chars**, `Quality`: **2 units / 150 chars**, TM/Glossary: **0 units**). Test **10 lines free** first. Packs: Starter `50,000` (`$4.99`) · Popular `130,000` (`$9.99`) · Studio `300,000` (`$19.99`). | **Primary (Whop MoR):** [lexiapps.dev/store/#credits](https://lexiapps.dev/store/#credits)<br>**Secondary PayPal:** [Starter](https://lexiapps.itch.io/lexi-ai-credits-starter) · [Popular](https://lexiapps.itch.io/lexi-ai-credits-popular) · [Studio](https://lexiapps.itch.io/lexi-ai-credits-studio) |
 
 - **3-Day Free Pro Trial:** Start an optional in-app 3-day Lexi Pro™ trial with **no card required**.
 - **Authorized Merchant of Record (Whop):** Primary checkout at [lexiapps.dev/store/](https://lexiapps.dev/store/) supports Card, Apple Pay, Google Pay, Crypto, and local payment methods with instant key delivery at [`lexiapps.dev/store/thanks/`](https://lexiapps.dev/store/thanks/) (receipt lookup via `#recover`).
@@ -167,18 +169,18 @@ Unlimited free machine translation, offline CPU MTranServer, Free Standard AI wi
 ## Getting Started
 
 ### Windows (10 / 11, 64-bit)
-1. **Download:** Grab the Windows installer (`~149.4 MiB`) from [lexiapps.dev/download/](https://lexiapps.dev/download/), [GitHub Releases](https://github.com/lexi-apps/lexi-game-translator/releases/latest), or the [Direct R2 Mirror](https://downloads.lexiapps.dev/Lexi-Game-Translator-Setup-latest.exe). Existing compatible installs auto-patch via a small `~27.5 MiB` delta update.
+1. **Download:** Grab the Windows installer (`~149.6 MiB`) from [lexiapps.dev/download/](https://lexiapps.dev/download/), [GitHub Releases](https://github.com/lexi-apps/lexi-game-translator/releases/latest), or the [Direct R2 Mirror](https://downloads.lexiapps.dev/Lexi-Game-Translator-Setup-latest.exe). Existing compatible installs auto-patch via a small `~27.7 MiB` delta update.
 2. **Install & Translate:** Run the per-user installer (no admin required), drop a game folder, choose your target language and translation engine, and press **Translate**.
 
 ### Linux & Steam Deck (Beta — `x86_64`)
-1. **Download:** Grab the **[AppImage](https://downloads.lexiapps.dev/Lexi-Game-Translator-latest-x86_64.AppImage)** (`~74.8 MiB`) or **[portable `.tar.gz`](https://downloads.lexiapps.dev/Lexi-Game-Translator-latest-linux-x86_64.tar.gz)** (`~78.9 MiB`).
+1. **Download:** Grab the **[AppImage](https://downloads.lexiapps.dev/Lexi-Game-Translator-latest-x86_64.AppImage)** (`~75.3 MiB`) or **[portable `.tar.gz`](https://downloads.lexiapps.dev/Lexi-Game-Translator-latest-linux-x86_64.tar.gz)** (`~79.3 MiB`).
 2. **Launch:**
    - **AppImage:** `chmod +x Lexi-Game-Translator-*.AppImage && ./Lexi-Game-Translator-*.AppImage`.
    - **Portable `.tar.gz` / Steam Deck Gaming Mode:** Extract and run `./lexi-game-translator.sh` (or `./launch_lexi_gaming.sh` for Steam Deck Gaming Mode).
 3. **Translate in your browser:** Opens a secure loopback-only `127.0.0.1` session in your browser (Desktop UI v2 — Svelte 5).
 
 ### Android (`arm64-v8a`, Android 8.0+)
-1. **Download:** Grab the official sideload APK (`~50.9 MiB`, `targetSdk 35`, 16 KB aligned — not on Google Play yet) from [lexiapps.dev/download/](https://lexiapps.dev/download/) or the [Direct R2 Mirror](https://downloads.lexiapps.dev/Lexi-Game-Translator-latest.apk).
+1. **Download:** Grab the official sideload APK (`~51.0 MiB`, `targetSdk 35`, 16 KB aligned — not on Google Play yet) from [lexiapps.dev/download/](https://lexiapps.dev/download/) or the [Direct R2 Mirror](https://downloads.lexiapps.dev/Lexi-Game-Translator-latest.apk).
 2. **Install & Choose a Path:** Allow browser installs once, open the **K02 Kitsune** icon, then either permanently repack a supported 5-engine game APK or turn on **Universal Live Screen OCR** over any game (on-device Google ML Kit v2 OCR; online/anti-cheat games use Live OCR only).
 
 ---
@@ -218,10 +220,10 @@ Lexi Game Translator™ is closed-source software. This repository hosts officia
 
 **Lexi Game Translator™**, **Windows 10/11 (`x64`)**, **Linux / Steam Deck (Beta, `x86_64`)** ve **Android (`arm64-v8a`)** üzerinde çalışan yerel öncelikli bir oyun çeviri aracıdır.
 
-- **Windows 10/11 (Tam Sürüm):** 18 oyun motoru, yeni **Masaüstü Ara Yüz v2 (Svelte 5)** (60 FPS Güvenli Grafik Kipi, **K02 Kitsune** simgesi, **`Noir / Kitsune`** dâhil 8 renk dünyası ve masaüstüne özel 13 dilli `Lexi™` maskot sesleri), isteğe bağlı yerel `--web` modu, sürekli DXGI Canlı Ekran OCR, `Alt+Shift+E` hızlı satır düzeltme, **Qt LaMa HD** Görsel Stüdyo, Live TTS, Kayıt Düzenleyici ve Fark (Save Diff), çevrim dışı tek oyunculu **RPGM `F10` Playtest Yardımcısı**, yerel Whisper altyazı ve JoiPlay/Steam Deck paketleyici (`~149,4 MiB` kurulum / `~27,5 MiB` hızlı otomatik yama).
-- **Linux ve Steam Deck (Beta):** Wine gerektirmeyen yerel **`AppImage` (`~74,8 MiB`)** ve taşınabilir **`.tar.gz` (`~78,9 MiB`)** + `launch_lexi_gaming.sh`; 18 oyun motoru, yerel POSIX ELF64 **Unreal Oodle (`.so`)** desteği, yalnızca `127.0.0.1`'e açık güvenli `--web` modu (**Masaüstü Ara Yüz v2**), tarayıcı içi **HTML5 `<canvas>` Görsel Stüdyo**, Steam/Proton `compatdata` keşfi ve tek kare RapidOCR-v4. *(Sürekli DXGI Canlı OCR, `Alt+Shift+E` ve Qt LaMa HD yalnızca Windows'tadır.)*
-- **Android (`arm64-v8a`, Android 8.0+):** Resmî doğrudan sideload APK (`~50,9 MiB`, `targetSdk 35`, 16 KB hizalı; **henüz Google Play'de değildir** — PC veya root gerekmez). **Yol A:** 5 motorda çevrim dışı kalıcı APK yeniden paketleme (`Ren'Py 7/8`, `RPG Maker MV/MZ`, `HTML/Twine`, `TyranoScript/TyranoBuilder`). **Yol B:** Her oyun için Evrensel Canlı Ekran OCR (cihaz içi **Google ML Kit v2 yalnızca OCR** yapar; ekran görüntüleri telefon dışına çıkmaz; çevrim içi/anti-cheat oyunlar yalnızca Canlı OCR ile okunur). Yeni K02 simge, 8 renk dünyası (`Noir / Kitsune` dâhil), 13 ara yüz dili (RTL Arapça dâhil), konuşan `Lexi™` maskot, Wi-Fi QR yama alıcısı, yalıtılmış `:checkout` ödeme süreci ve çift aynalı Ed25519 + SHA-256 + sertifika doğrulamalı güncelleyici.
+- **Windows 10/11 (Tam Sürüm):** 18 oyun motoru, yeni **Masaüstü Ara Yüz v2 (Svelte 5)** (60 FPS Güvenli Grafik Kipi, **K02 Kitsune** simgesi, **`Noir / Kitsune`** dâhil 8 renk dünyası ve masaüstüne özel 13 dilli `Lexi™` maskot sesleri), isteğe bağlı yerel `--web` modu, sürekli DXGI Canlı Ekran OCR, `Alt+Shift+E` hızlı satır düzeltme, **Qt LaMa HD** Görsel Stüdyo, Live TTS, Kayıt Düzenleyici ve Fark (Save Diff), çevrim dışı tek oyunculu **RPGM `F10` Playtest Yardımcısı**, yerel Whisper altyazı ve JoiPlay/Steam Deck paketleyici (`~149,6 MiB` kurulum / `~27,7 MiB` hızlı otomatik yama).
+- **Linux ve Steam Deck (Beta):** Wine gerektirmeyen yerel **`AppImage` (`~75,3 MiB`)** ve taşınabilir **`.tar.gz` (`~79,3 MiB`)** + `launch_lexi_gaming.sh`; 18 oyun motoru, yerel POSIX ELF64 **Unreal Oodle (`.so`)** desteği, yalnızca `127.0.0.1`'e açık güvenli `--web` modu (**Masaüstü Ara Yüz v2**), tarayıcı içi **HTML5 `<canvas>` Görsel Stüdyo**, Steam/Proton `compatdata` keşfi ve tek kare RapidOCR-v4. *(Sürekli DXGI Canlı OCR, `Alt+Shift+E` ve Qt LaMa HD yalnızca Windows'tadır.)*
+- **Android (`arm64-v8a`, Android 8.0+):** Resmî doğrudan sideload APK (`~51,0 MiB`, `targetSdk 35`, 16 KB hizalı; **henüz Google Play'de değildir** — PC veya root gerekmez). **Yol A:** 5 motorda çevrim dışı kalıcı APK yeniden paketleme (`Ren'Py 7/8`, `RPG Maker MV/MZ`, `HTML/Twine`, `TyranoScript/TyranoBuilder`). **Yol B:** Her oyun için Evrensel Canlı Ekran OCR (cihaz içi **Google ML Kit v2 yalnızca OCR** yapar; ekran görüntüleri telefon dışına çıkmaz; çevrim içi/anti-cheat oyunlar yalnızca Canlı OCR ile okunur). Yeni K02 simge, 8 renk dünyası (`Noir / Kitsune` dâhil), 13 ara yüz dili (RTL Arapça dâhil), konuşan `Lexi™` maskot, Wi-Fi QR yama alıcısı, yalıtılmış `:checkout` ödeme süreci ve çift aynalı Ed25519 + SHA-256 + sertifika doğrulamalı güncelleyici.
 - **macOS:** Henüz desteklenmemektedir.
-- **Fiyatlandırma:** **Basic süresiz ücretsizdir.** İsteğe bağlı **Lexi Pro™** uygulama içi kartsız 3 gün ücretsiz denenebilir; Ömür Boyu lansman fiyatı **`$19.99`** (normal `$40`, **`+10.000` bonus kullanım birimi**, **1 cihaz = 1 lisans — Windows, Linux/Steam Deck Beta VEYA Android**), Aylık **`$6/ay`**. İsteğe bağlı **Bulut Çeviri Kullanım Paketleri** (aylık abonelik yok, kullandıkça öde): Starter `25.000` (`$4.99`), Popular `65.000` (`$9.99`), Studio `150.000` (`$19.99`); Fast `1` birim / 150 karakter, Quality `2` birim / 150 karakter, TM/Sözlük `0` birim, `10` satır ücretsiz önizleme. Birincil mağaza: **Whop MoR** ([lexiapps.dev/store/](https://lexiapps.dev/store/)) · İkincil PayPal: [itch.io](https://lexiapps.itch.io/lexi-pro-lifetime) & [Patreon](https://www.patreon.com/cw/LexiApps). İletişim: **`hello@lexiapps.dev`**.
+- **Fiyatlandırma:** **Basic süresiz ücretsizdir.** İsteğe bağlı **Lexi Pro™** uygulama içi kartsız 3 gün ücretsiz denenebilir; Ömür Boyu lansman fiyatı **`$19.99`** (normal `$40`, **`+10.000` bonus kullanım birimi**, **1 cihaz = 1 lisans — Windows, Linux/Steam Deck Beta VEYA Android**), Aylık **`$6/ay`**. İsteğe bağlı **Bulut Çeviri Kullanım Paketleri** (aylık abonelik yok, kullandıkça öde): Starter `50.000` (`$4.99`), Popular `130.000` (`$9.99`), Studio `300.000` (`$19.99`); Fast `1` birim / 150 karakter, Quality `2` birim / 150 karakter, TM/Sözlük `0` birim, `10` satır ücretsiz önizleme. Birincil mağaza: **Whop MoR** ([lexiapps.dev/store/](https://lexiapps.dev/store/)) · İkincil PayPal: [itch.io](https://lexiapps.itch.io/lexi-pro-lifetime) & [Patreon](https://www.patreon.com/cw/LexiApps). İletişim: **`hello@lexiapps.dev`**.
 
 </details>
